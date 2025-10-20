@@ -1,0 +1,5 @@
+export { default as HomePage } from './views/HomePage.vue'
+export { default as QuienesSomosPage } from './views/QuienesSomosPage.vue'
+export { default as MisionVisionPage } from './views/MisionVisionPage.vue'
+export { default as DirectorioConsejoPage } from './views/DirectorioConsejoPage.vue'
+export { default as ReunionesConsejoPage } from './views/ReunionesConsejoPage.vue'
